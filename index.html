@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitC — Registro de Macros</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <h1 class="app-title">FitC</h1>
+    <p class="app-subtitle">Registro de macronutrientes</p>
+  </header>
+
+  <!-- 4 tabs: Hoy, Alimentos, Historial, Ajustes -->
+  <nav class="tab-nav">
+    <a href="#dashboard" class="tab-link" data-tab="dashboard">Hoy</a>
+    <a href="#foods"     class="tab-link" data-tab="foods">Alimentos</a>
+    <a href="#history"   class="tab-link" data-tab="history">Historial</a>
+    <a href="#settings"  class="tab-link" data-tab="settings">Ajustes</a>
+  </nav>
+
+  <main id="app" class="app-content">
+    <p class="loading-msg">Cargando…</p>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
